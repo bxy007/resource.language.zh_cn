@@ -23610,12 +23610,12 @@ msgstr "允许在蓝光完整菜单播放时自动切换匹配的PGS字幕轨。
 #. Standard Dolby Vision (Display-Led) output mode selector.
 msgctxt "#69260"
 msgid "DV-std output mode"
-msgstr "标准杜比视界输出模式"
+msgstr "Display Led输出模式"
 
 #. Help for the Standard Dolby Vision output mode selector.
 msgctxt "#69261"
-msgid "Choose the output mode for Display-Led standard Dolby Vision. IPT-PQc2 is the default path. IPT-PQc2 direct subtitles and YCbCr direct subtitles avoid Core 3 color conversion for higher video precision while bypassing Dolby Vision subtitle tone mapping; if unsupported during playback, output automatically reverts to IPT-PQc2 with a notification."
-msgstr "选择显示端引导（TV-Led）标准杜比视界的输出方式。IPT-PQc2为默认路径；IPT-PQc2字幕直出与YCbCr字幕直出可减少色彩往返转换误差，同时跳过杜比视界字幕映射直出字幕；若播放时硬件或片源不支持，将自动回退到IPT-PQc2并弹窗提示。"
+msgid "Choose the output mode for Display-Led standard Dolby Vision. IPT-PQc2 is the default path. IPT-PQc2 direct subtitles and YCbCr direct subtitles avoid Core 3 color conversion for higher video precision while bypassing Dolby Vision subtitle tone mapping. In YCbCr direct subtitles mode, IPT-encoded sources (such as Profile 5) automatically fall back to IPT-PQc2 direct subtitles without a notification; if unsupported during playback, output automatically reverts to IPT-PQc2 with a notification."
+msgstr "选择Display Led标准杜比视界的输出方式。IPT-PQc2为默认路径；IPT-PQc2字幕直出与YCbCr字幕直出可减少色彩往返转换误差，同时跳过杜比视界字幕映射直出字幕；YCbCr字幕直出模式下遇到IPT编码片源（如Profile 5）会自动静默回退到IPT-PQc2字幕直出；若仍不支持，将自动回退到IPT-PQc2并弹窗提示。"
 
 msgctxt "#69262"
 msgid "IPT-PQc2"
@@ -23652,3 +23652,7 @@ msgstr "片源或元数据不支持"
 msgctxt "#69270"
 msgid "hardware check failed"
 msgstr "硬件寄存器校验未通过"
+
+msgctxt "#69271"
+msgid "direct IPT-PQc2 subtitles unavailable"
+msgstr "IPT-PQc2字幕直出不可用"
