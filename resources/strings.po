@@ -23682,8 +23682,8 @@ msgid "Custom display parameters in Dolby Vision mode"
 msgstr "自定义显示设备杜比视界模式下参数"
 
 msgctxt "#69406"
-msgid "Player-Led (LLDV/Player-LED) uses the receiver's native Dolby Vision EDID block with a D65 white point (no extra white-point adaptation). Enable custom parameters to override gamut, luminance or white point; HDMI output format can always be adjusted independently. Display-Led (STD-DV/TV-LED) uses the display's native mapping."
-msgstr "播放器主导 (LLDV/Player-LED) 默认直接使用显示设备原版杜比视界 VSVDB 块与标准 D65 白点（不附加白点矩阵）。开启自定义可覆写色域、亮度或白点；HDMI 输出格式可随时独立调节。显示设备主导 (STD-DV/TV-LED) 时由显示设备原生映射。"
+msgid "Player-Led (LLDV/Player-LED) uses the receiver's native Dolby Vision EDID block with a D65 white point (no extra white-point adaptation). Enable custom parameters to override gamut, luminance or white point; HDMI output format can always be adjusted independently."
+msgstr "播放器主导 (LLDV/Player-LED) 默认直接使用显示设备原版杜比视界 VSVDB 块与标准 D65 白点（不附加白点矩阵）。开启自定义可覆写色域、亮度或白点；HDMI 输出格式可随时独立调节。"
 
 msgctxt "#69407"
 msgid "Custom display parameters in HDR10 mode"
@@ -23822,8 +23822,8 @@ msgid "BT.1886 / Gamma 2.4 (read-only)"
 msgstr "BT.1886 / Gamma 2.4（只读）"
 
 msgctxt "#69443"
-msgid "Player-Led (LLDV/Player-LED); Display-Led (STD-DV/TV-LED) uses display native mapping"
-msgstr "播放器主导 (LLDV/Player-LED)；显示设备主导 (STD-DV/TV-LED) 由显示设备原生映射"
+msgid "Player-Led (LLDV/Player-LED) & Dolby Vision desktop"
+msgstr "播放器主导 (LLDV/Player-LED) 与杜比视界桌面"
 
 msgctxt "#69444"
 msgid "VS10 -> HDR10 (incl. DV -> HDR10) & HDR10 desktop (dovi5)"
@@ -24066,8 +24066,8 @@ msgid "max"
 msgstr "上限"
 
 msgctxt "#69510"
-msgid "HDMI tunnel format for Player-Led (LLDV) Dolby Vision output. Standard uses 12-bit YUV 4:2:2; when the display VSVDB advertises LLDV RGB 4:4:4 support, RGB 12-bit/10-bit can be negotiated at <=30Hz and automatically falls back to 4:2:2 at 4K 50/60Hz. Display-Led (TV-Led) always uses 8-bit RGB tunneling."
-msgstr "播放器主导（LLDV）杜比视界输出的 HDMI 隧道格式。标准模式使用 12-bit YUV 4:2:2；当显示设备 VSVDB 声明支持 LLDV RGB 4:4:4 时，可在 30Hz 及以下协商 RGB 12-bit/10-bit，并在 4K 50/60Hz 下自动回落到 4:2:2。显示设备主导（TV-Led）始终固定使用 8-bit RGB 隧道。"
+msgid "HDMI tunnel format for Player-Led (LLDV) Dolby Vision output. Standard uses 12-bit YUV 4:2:2; when the display VSVDB advertises LLDV RGB 4:4:4 support, RGB 12-bit/10-bit can be negotiated at <=30Hz and automatically falls back to 4:2:2 at 4K 50/60Hz."
+msgstr "播放器主导（LLDV）杜比视界输出的 HDMI 隧道格式。标准模式使用 12-bit YUV 4:2:2；当显示设备 VSVDB 声明支持 LLDV RGB 4:4:4 时，可在 30Hz 及以下协商 RGB 12-bit/10-bit，并在 4K 50/60Hz 下自动回落到 4:2:2。"
 
 msgctxt "#69511"
 msgid "Independent HDMI chroma subsampling and bit depth for SDR output (separate from System -> Display). 4:4:4 10/12-bit automatically falls back to 4:2:2 at 4K 50/60Hz; choose 4:4:4 8-bit for HDMI 1.4 or bandwidth-limited SDR displays."
