@@ -22304,7 +22304,7 @@ msgstr "转换HDR10为"
 #. "Dolby Vision VS10"
 #: system/settings/settings.xml
 msgctxt "#60056"
-msgid "Convert HDR10 video using VS10 to the selected output format (also applies to PQ HDR Vivid when not converted to DV and no native output is used)."
+msgid "Convert HDR10 video using VS10 to the selected output format (also applies to PQ HDR Vivid when not converted to Dolby Vision and no native output is used)."
 msgstr "使用 VS10 将 HDR10 视频转换为所选输出格式（未转为杜比视界且无原生输出的 PQ 型 HDR Vivid 也共用此项）。"
 
 #. "Dolby Vision VS10"
@@ -22328,7 +22328,7 @@ msgstr "转换HLG为"
 #. "Dolby Vision VS10"
 #: system/settings/settings.xml
 msgctxt "#60060"
-msgid "Convert HLG video using VS10 to the selected output format (processed by VS10 as SDR; also applies to HLG HDR Vivid when not converted to DV and no native output is used)."
+msgid "Convert HLG video using VS10 to the selected output format (processed by VS10 as SDR; also applies to HLG HDR Vivid when not converted to Dolby Vision and no native output is used)."
 msgstr "使用 VS10 将 HLG 视频转换为所选输出格式（VS10 按 SDR 处理；未转为杜比视界且无原生输出的 HLG 型 HDR Vivid 也共用此项）。"
 
 #. "Dolby Vision VS10"
@@ -22568,8 +22568,8 @@ msgstr "CMv4.0附加"
 #. Help text for setting "CMv4.0 append setting" of label #60320
 #: system/settings/settings.xml
 msgctxt "#60321"
-msgid "Controls when CMv4.0 is appended to the Dolby Vision RPU during playback."
-msgstr "控制播放时何时把CMv4.0附加到DV的RPU上。外接视频处理器打开时不会附加，因为这些trim到不了DV引擎。"
+msgid "Adds default CMv4.0 data to Dolby Vision sources that lack it. Compatible devices may map the picture differently.[CR]Skipped with an external video processor or when VS10 converts Dolby Vision to HDR10 or SDR."
+msgstr "给缺少 CMv4.0 的杜比视界片源补默认映射数据，可能改变画面的亮度和色彩表现。[CR]外接视频处理器工作时，或 VS10 转 HDR10、SDR 时跳过附加。"
 
 #. "CMv4.0 append"
 #: system/settings/settings.xml
@@ -22604,14 +22604,14 @@ msgstr "CMv4.0自动触发"
 #. Help text for setting "CMv4.0 auto trigger" of label #60330
 #: system/settings/settings.xml
 msgctxt "#60331"
-msgid "Only applies when [CMv4.0 append] is set to [Auto]. Selects the condition that triggers appending CMv4.0 to the Dolby Vision RPU, based on the content's source mastering brightness. [Source] appends when the display's peak luminance is at or above the source's maximum brightness. [1000 nits], [2000 nits], [4000 nits] and [10000 nits] append when the source's maximum brightness is at or below the selected value. In all cases CMv4.0 is also appended whenever the RPU carries no L2 trim."
-msgstr "仅当[CMv4.0附加]设为[自动]时生效。按内容的片源母版亮度，选择何时把CMv4.0附加到DV的RPU上。[片源]在显示器峰值亮度不低于片源最大亮度时附加。[1000尼特]、[2000尼特]、[4000尼特]和[10000尼特]在片源最大亮度不高于所选值时附加。无论哪种，只要RPU没有L2 trim，也会附加CMv4.0。"
+msgid "Append when the mastering peak is at or below the threshold. Missing L2 trims also trigger append.[CR]Display peak uses the detected peak. A number sets a fixed threshold in nits."
+msgstr "母版峰值不超过门槛时附加，缺少 L2 微调也会附加。[CR]选「显示设备峰值」用盒子识别到的亮度，选数字用固定门槛（nit）。"
 
 #. "CMv4.0 auto trigger"
 #: system/settings/settings.xml
 msgctxt "#60332"
-msgid "Source"
-msgstr "片源"
+msgid "Display peak"
+msgstr "显示设备峰值"
 
 #. "CMv4.0 auto trigger"
 #: system/settings/settings.xml
@@ -22652,8 +22652,8 @@ msgstr "CMv4.0自动2余量（%）"
 #. Help text for setting "CMv4.0 Auto 2 headroom" of label #60338
 #: system/settings/settings.xml
 msgctxt "#60339"
-msgid "Only applies when [CMv4.0 append] is set to [Auto 2]. Auto 2 decides per frame whether to append CMv4.0: it appends while the frame's own peak brightness (Level 1) is at or below the display's peak luminance plus this headroom, and falls back to native CMv2.9 on brighter frames that exceed it. At 0% the frame peak must not exceed the display peak; at 20% it may exceed it by up to 20% (e.g. 1200 nits on a 1000-nit display). CMv4.0 is also always appended when the frame carries no L2 trim. Unlike [Auto], which decides once per file from the stream mastering peak, Auto 2 re-evaluates every frame."
-msgstr "仅当[CMv4.0附加]设为[自动2]时生效。自动2按帧决定是否附加CMv4.0：这一帧自身的峰值亮度（Level 1）不超过显示器峰值亮度加上这份余量时就附加，更亮、超出余量的帧退回原生CMv2.9。0%时帧峰值不得超过显示器峰值；20%时最多可以高出20%（例如1000尼特的显示器上允许1200尼特）。这一帧没有L2 trim时也会附加CMv4.0。和[自动]不同，[自动]按整条流的母版峰值决定一次，自动2每一帧都重新判断。在播放器主导 (LLDV/Player-LED) 或 VS10 转换输出时，自动2会固定成[总是]，因为逐帧在CMv2.9和CMv4.0之间切换会让接收端重新锁定DV。"
+msgid "Compare each frame peak to the display peak plus headroom. A 1000-nit display with 20% headroom gives 1200 nits.[CR]Append at or below the threshold or when L2 is missing. In LLDV, Auto 2 acts as Always."
+msgstr "按帧峰值判断。1000 nit 的设备加 20% 余量，门槛是 1200 nit。[CR]帧峰值不超过门槛或缺少 L2 时附加。播放器主导（LLDV）按「总是」处理。"
 
 #. "Dolby Vision Video Processor"
 #: system/settings/settings.xml
@@ -22814,8 +22814,8 @@ msgstr "提升使用VS10转为SDR时的输出亮度"
 #. Dolby Vision VS10 SDR brightness boost
 #: system/settings/settings.xml
 msgctxt "#60639"
-msgid "Brightens DV and HDR10 content converted to SDR via VS10, which otherwise looks dim next to the GUI and native SDR files. Off keeps the stock tone mapping. Auto assumes the source peaks at its actual content peak brightness (MaxCLL) instead of its mastering display peak - the strongest boost that cannot clip; does nothing when that metadata is missing. Manual sets a ceiling on the assumed source peak: titles below the ceiling get the Auto boost, brighter titles are treated as peaking at the ceiling and their content above it clips; the ceiling is also used for titles without metadata. HLG sources are not affected."
-msgstr "加亮经VS10转成SDR的DV和HDR10内容，否则它们会比界面和原生SDR文件更暗。[关]保持原来的色调映射。[自动]把片源峰值当作实际内容峰值（MaxCLL），而不是母版显示器峰值，这是不会削掉高光的最大提升；没有这份元数据时不起作用。[手动]给假定的片源峰值设一个上限：低于上限的片子得到自动提升，更亮的片子按上限当作峰值，超出部分的高光会被削掉；没有元数据的片子也使用这个上限。不影响HLG。"
+msgid "Brighten Dolby Vision and HDR10 mapped to SDR. Auto uses MaxCLL if present. Off keeps the original mapping.[CR]Manual sets a source peak cap even without metadata. Highlights above it clip. HLG is unaffected."
+msgstr "加亮 VS10 转 SDR 的杜比视界和 HDR10。关闭保留原映射，自动按 MaxCLL 提亮，缺数据时保留原映射。[CR]手动限制片源峰值，无峰值数据时也生效。超出上限的高光会被削掉。HLG 保持原映射。"
 
 #. Spinner option for the VS10 SDR brightness boost: disabled
 #: system/settings/settings.xml
@@ -23934,8 +23934,8 @@ msgid "Generate dynamic RPU before VS10 for HDR10 (L1/L5)"
 msgstr "HDR10 进 VS10 前生成动态 RPU (L1/L5)"
 
 msgctxt "#69477"
-msgid "Analyze static HDR10 frames in real time (HEVC/AV1) and synthesize per-frame Dolby Vision L1/L5 RPU metadata before VS10 conversion. Applies when converting HDR10 to Dolby Vision, HDR10, or SDR. Enabling this from Off during playback requires re-initializing the video decoder (reopening the video) to take effect; if already enabled while set to Do not convert, frames are pre-analyzed in the background so mid-playback VS10 switching takes effect immediately. Whether L5 active-area metadata is forwarded to the display still follows the Display-Led (STD-DV/TV-LED) Level 5 setting."
-msgstr "对静态 HDR10（HEVC/AV1）实时逐帧分析亮度与黑边，在进入 VS10 引擎前合成逐帧杜比视界 L1/L5 RPU 元数据。将 HDR10 转换为杜比视界、HDR10 或 SDR 时均生效。播放途中由关闭改为开启需重新初始化视频解码器（重新打开影片）后才生效；若起播前已开启且当前设为「不转换」，则后台持续预热分析，播放中随时切入 VS10 即可立即生效。L5 黑边元数据是否传递给显示设备，仍由显示设备主导 (STD-DV/TV-LED) 的 Level 5 设置控制。"
+msgid "Generate per-frame L1/L5 for HEVC/AV1 HDR10 mapped to Dolby Vision, HDR10 or SDR.[CR]Reopen the video after enabling. With it enabled at startup, switching works live. L5 follows Display-Led settings."
+msgstr "逐帧分析 HDR10（HEVC/AV1）的亮度与黑边，生成 L1/L5，供 VS10 转杜比视界、HDR10 或 SDR。[CR]播中开启需重开影片。起播前已开启时可直接切入 VS10。L5 透传由显示设备主导的 Level 5 设置控制。"
 
 msgctxt "#69478"
 msgid "Custom primaries exceed the Dolby VSVDB encodable range."
@@ -24054,8 +24054,8 @@ msgid "CIE 1931 chromaticity coordinate (0.20–0.45) for the custom display whi
 msgstr "自定义显示白点的 CIE 1931 色度坐标（范围 0.20–0.45），须位于当前生效的三原色三角形内部。"
 
 msgctxt "#69507"
-msgid "Peak brightness (in nits, capped at SDR display peak luminance) for Kodi OSD and subtitles when VS10 outputs SDR."
-msgstr "VS10 输出 SDR 时 Kodi OSD 与字幕的峰值亮度（nits，上限受 SDR 设备峰值亮度约束）。"
+msgid "Peak brightness in nits for Kodi OSD and subtitles when VS10 outputs SDR. The limit is 500 nits or the SDR display peak luminance if it is lower."
+msgstr "VS10 输出 SDR 时 Kodi OSD 与字幕的峰值亮度。上限为 500 nit，设备峰值低于 500 nit 时取设备峰值。"
 
 msgctxt "#69508"
 msgid "min"
@@ -24072,3 +24072,175 @@ msgstr "播放器主导（LLDV）杜比视界输出的 HDMI 隧道格式。标�
 msgctxt "#69511"
 msgid "Independent HDMI chroma subsampling and bit depth for SDR output (separate from System -> Display). 4:4:4 10/12-bit automatically falls back to 4:2:2 at 4K 50/60Hz; choose 4:4:4 8-bit for HDMI 1.4 or bandwidth-limited SDR displays."
 msgstr "为 SDR 输出单独指定 HDMI 色度采样与位深（与“系统 → 显示”设置互不干扰）。4:4:4 10/12-bit 在 4K 50/60Hz 下会自动回落到 4:2:2；若接 HDMI 1.4 或带宽受限的 SDR 显示器，可选择 4:4:4 8-bit。"
+
+msgctxt "#69512"
+msgid "HDR Vivid"
+msgstr "HDR Vivid"
+
+msgctxt "#69513"
+msgid "HDR Vivid (PQ)"
+msgstr "HDR Vivid（PQ）"
+
+msgctxt "#69514"
+msgid "HDR Vivid (HLG)"
+msgstr "HDR Vivid（HLG）"
+
+msgctxt "#69515"
+msgid "Choose the output for this HDR Vivid base layer. Original requires display support for its PQ or HLG signal."
+msgstr "为这种 HDR Vivid 基底选择输出。选择原始输出时，显示设备须支持对应的 PQ 或 HLG 信号。"
+
+msgctxt "#69516"
+msgid "Prefer native Vivid, otherwise follow the base HDR setting"
+msgstr "优先原生 Vivid，否则跟随对应的 HDR 基底设置"
+
+msgctxt "#69517"
+msgid "Dynamic HDR Priority"
+msgstr "动态 HDR 优先级"
+
+msgctxt "#69518"
+msgid "Priority 1"
+msgstr "优先级1"
+
+msgctxt "#69519"
+msgid "Priority 2"
+msgstr "优先级2"
+
+msgctxt "#69520"
+msgid "Use this order when multiple dynamic HDR formats are available. The remaining format has third priority."
+msgstr "有多个动态 HDR 格式可用时按此顺序选择，余下的格式排在第三。"
+
+msgctxt "#69521"
+msgid "Choose an output for HDR10+ video. VS10 uses the source dynamic metadata when converting."
+msgstr "为 HDR10+ 视频选择输出。VS10 转换时会使用源视频的动态元数据。"
+
+msgctxt "#69522"
+msgid "Using static HDR10. Dynamic signaling is unavailable"
+msgstr "动态信令不可用，输出静态 HDR10"
+
+msgctxt "#69523"
+msgid "Using static HLG. Dynamic signaling is unavailable"
+msgstr "动态信令不可用，输出静态 HLG"
+
+msgctxt "#69524"
+msgid "Profile 8.4 unavailable. Processing HLG base layer"
+msgstr "Profile 8.4 不可用，处理 HLG 基底"
+
+msgctxt "#69525"
+msgid "Dynamic metadata unavailable. Processing base layer"
+msgstr "动态元数据不可用，处理基底"
+
+msgctxt "#69526"
+msgid "Original output unavailable"
+msgstr "原始输出不可用"
+
+msgctxt "#69527"
+msgid "Requested output unavailable"
+msgstr "请求的输出不可用"
+
+msgctxt "#69528"
+msgid "Choose how VS10 estimates peak brightness from HDR10+ metadata during conversion."
+msgstr "选择 VS10 转换时从 HDR10+ 元数据估算峰值亮度的方法。"
+
+msgctxt "#69529"
+msgid "Convert HDR10+ video to"
+msgstr "HDR10+ 视频输出"
+
+msgctxt "#69530"
+msgid "HDR10+"
+msgstr "HDR10+"
+
+msgctxt "#69531"
+msgid "Dolby Vision"
+msgstr "杜比视界"
+
+msgctxt "#69532"
+msgid "Original"
+msgstr "原始"
+
+msgctxt "#69533"
+msgid "Original (unavailable)"
+msgstr "原始（不可用）"
+
+msgctxt "#69534"
+msgid "Non-10-bit SDR video output mode"
+msgstr "非10位SDR视频输出方式"
+
+msgctxt "#69535"
+msgid "10-bit SDR video output mode"
+msgstr "10位SDR视频输出方式"
+
+msgctxt "#69536"
+msgid "HDR10 video output mode"
+msgstr "HDR10视频输出方式"
+
+msgctxt "#69537"
+msgid "HLG video output mode"
+msgstr "HLG视频输出方式"
+
+msgctxt "#69538"
+msgid "Dolby Vision video output mode"
+msgstr "杜比视界视频输出方式"
+
+msgctxt "#69539"
+msgid "HDR10+ video output mode"
+msgstr "HDR10+视频输出方式"
+
+msgctxt "#69540"
+msgid "HDR Vivid (PQ) video output mode"
+msgstr "HDR Vivid（PQ）视频输出方式"
+
+msgctxt "#69541"
+msgid "HDR Vivid (HLG) video output mode"
+msgstr "HDR Vivid（HLG）视频输出方式"
+
+msgctxt "#69542"
+msgid "Original format"
+msgstr "原格式"
+
+msgctxt "#69543"
+msgid "Map to SDR"
+msgstr "映射为SDR"
+
+msgctxt "#69544"
+msgid "Map to HDR10"
+msgstr "映射为HDR10"
+
+msgctxt "#69545"
+msgid "Map to Dolby Vision"
+msgstr "映射为杜比视界"
+
+msgctxt "#69546"
+msgid "Discard RPU and process as HDR10"
+msgstr "丢弃RPU，按HDR10处理"
+
+msgctxt "#69547"
+msgid "Discard RPU and process as HLG"
+msgstr "丢弃RPU，按HLG处理"
+
+msgctxt "#69548"
+msgid "Generate dynamic RPU before HDR10 enters VS10 (L1/L5)"
+msgstr "HDR10进VS10前生成动态RPU（L1/L5）"
+
+msgctxt "#69549"
+msgid "Original format requires display support for this dynamic HDR format. Discarding the metadata uses the HDR10 or HLG output setting for the base layer. Mapping uses the source dynamic metadata when available."
+msgstr "原格式要求显示设备支持当前的动态HDR格式。丢弃时忽略片源的动态元数据，按基础层对应的HDR10或HLG输出设置处理。映射时会使用片源中可用的动态元数据。"
+
+msgctxt "#69550"
+msgid "Use the source mapping data, including native CMv4.0."
+msgstr "使用片源原有映射数据，原生 CMv4.0 照常使用。"
+
+msgctxt "#69551"
+msgid "Only append to CMv2.9 with no L2 trims.[CR]L2 stores brightness and color adjustments."
+msgstr "只给缺少 L2 的 CMv2.9 附加。[CR]L2 是旧版亮度和色彩微调。"
+
+msgctxt "#69552"
+msgid "Append whenever CMv4.0 is missing, even if L2 is present."
+msgstr "缺少 CMv4.0 就附加，已有 L2 微调也会附加。"
+
+msgctxt "#69553"
+msgid "Append when the mastering peak fits the limit.[CR]Display peak or fixed nits set the limit. Missing L2 also triggers."
+msgstr "母版峰值不超过门槛时附加。[CR]门槛取显示峰值或所选数字，缺少 L2 微调也会附加。"
+
+msgctxt "#69554"
+msgid "Append if frame peak ≤ display peak + headroom.[CR]Missing L2 also triggers append. LLDV uses Always."
+msgstr "帧峰值不超过显示峰值加余量时附加。[CR]缺少 L2 微调也附加。播放器主导按「总是」处理。"
