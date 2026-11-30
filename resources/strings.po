@@ -20520,16 +20520,6 @@ msgctxt "#39195"
 msgid "Enable this option for the best picture quality. Disabling reduces the load on resource-limited systems."
 msgstr "启用该选项可获得最佳画质。禁用可减少资源有限系统的负荷。"
 
-#. Title of Dolby Vision RPU conversion setting
-msgctxt "#39196"
-msgid "Convert profile 7"
-msgstr "转换杜比视界Profile 7"
-
-#. Help text for setting "Convert Dolby Vision for compatibility" of label #39196
-msgctxt "#39197"
-msgid "Convert Dolby Vision profile 7 to profile 7 MEL or profile 8.1"
-msgstr "按所选转换模式，将杜比视界Profile 7转换为Profile 7 MEL或Profile 8.1。"
-
 #. Title of "Allowed HDR dynamic metadata formats" setting
 msgctxt "#39198"
 msgid "Allowed HDR dynamic metadata formats"
@@ -22846,36 +22836,6 @@ msgstr "DV输出类型已自动指定"
 msgctxt "#60651"
 msgid "Set once the Dolby Vision output type and VS10 mappings have been assigned automatically from the display capabilities. Cleared by a settings reset, which re-runs the assignment on the next start with a connected display."
 msgstr "DV输出类型和VS10对应关系已按显示器能力自动指定后，此项会被置位。重置设置会清掉它，下次在已连接显示器的情况下启动时会重新指定。"
-
-#. Title of Dolby Vision RPU conversion setting
-#: system/settings/settings.xml
-msgctxt "#69196"
-msgid "Convert DV Profile 7 FEL to MEL or to Profile 8.1"
-msgstr "把DV Profile 7 FEL转换成MEL或Profile 8.1"
-
-#. Help text for setting "Convert Dolby Vision for compatibility" of label #69196
-#: system/settings/settings.xml
-msgctxt "#69197"
-msgid "Convert DV profile 7 FEL to MEL or to profile 8.1. Only use this setting if needed for audio sync issues with SoC S905X4. There is no need to use this setting with SoC S922X."
-msgstr "把DV Profile 7 FEL转换成MEL或Profile 8.1。只在S905X4上出现音画同步问题时才用。S922X不需要这项。"
-
-#. Dolby Vision RPU Conversion
-#: system/settings/settings.xml
-msgctxt "#69300"
-msgid "Off"
-msgstr "关"
-
-#. Dolby Vision RPU Conversion
-#: system/settings/settings.xml
-msgctxt "#69301"
-msgid "to P7MEL"
-msgstr "转为P7MEL"
-
-#. Dolby Vision RPU Conversion
-#: system/settings/settings.xml
-msgctxt "#69302"
-msgid "to P8.1"
-msgstr "转为P8.1"
 
 #~ msgctxt "#35217"
 #~ msgid "The savestate can only be loaded with \"{0:s}\". Erase savestate and continue?"
