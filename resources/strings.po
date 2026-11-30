@@ -22655,7 +22655,7 @@ msgstr "设置外接视频处理器的DV输出信号类型"
 #: system/settings/settings.xml
 msgctxt "#60502"
 msgid "Set when using an external Video Processor (VP) such as madVR or Lumagen, since no DV Dynamic Tone Mapping (DTM) is applied. All DV video output signal types carry full-capability DV (including FEL). Enabling an external VP turns off Use HDR desktop (SDR desktop). HDR10 modes include HDR10 InfoFrame metadata and can also be used directly with displays that perform well with HDR10."
-msgstr "搭配外接视频处理器（如 madVR、Lumagen）使用时设置，此时不执行杜比视界动态色调映射（DTM），所有杜比视界输出均保留完整信号能力（含 FEL）。启用外接视频处理器时，“使用 HDR 桌面”会自动设为“关”（SDR 桌面）。HDR10 模式包含 HDR10 InfoFrame 元数据，对 HDR10 表现良好的显示设备也可不经外接处理器直接使用。"
+msgstr "搭配 madVR、Lumagen 等处理器使用，跳过杜比视界动态色调映射，保留 FEL。[CR]启用后桌面切为 SDR。HDR10 输出带 InfoFrame，可直连能良好处理 HDR10 的显示设备。"
 
 #. "Dolby Vision Video Processor"
 #: system/settings/settings.xml
