@@ -24204,3 +24204,7 @@ msgstr "母版峰值不超过门槛时附加。[CR]门槛取显示峰值或所�
 msgctxt "#69554"
 msgid "Append if frame peak ≤ display peak + headroom.[CR]Missing L2 also triggers append. LLDV uses Always."
 msgstr "帧峰值不超过显示峰值加余量时附加。[CR]缺少 L2 微调也附加。播放器主导按「总是」处理。"
+
+msgctxt "#69555"
+msgid "Automatic video processor bypass unavailable. Using normal processing"
+msgstr "自动视频处理器旁路不可用，使用常规处理"
