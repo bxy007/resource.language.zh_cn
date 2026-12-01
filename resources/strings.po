@@ -24208,3 +24208,11 @@ msgstr "帧峰值不超过显示峰值加余量时附加。[CR]缺少 L2 微调�
 msgctxt "#69555"
 msgid "Automatic video processor bypass unavailable. Using normal processing"
 msgstr "自动视频处理器旁路不可用，使用常规处理"
+
+msgctxt "#69556"
+msgid "SDR mapping floor (automatic)"
+msgstr "SDR 映射最低亮度（自动）"
+
+msgctxt "#69557"
+msgid "Core 3 Mode 3 uses a hardware-fixed 0.005–100 nit BT.1886 OETF (20,000:1). The displayed floor is the decoded VSVDB peak divided by 20,000. VSVDB quantisation limits how closely the encoded minimum can match this floor."
+msgstr "Core 3 模式 3 使用硬件固定的 0.005–100 尼特 BT.1886 OETF（20,000:1）。显示的最低亮度为 VSVDB 解码峰值除以 20,000。VSVDB 的量化步进限制了编码最低亮度与此值的匹配精度。"
