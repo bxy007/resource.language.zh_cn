@@ -24216,3 +24216,15 @@ msgstr "SDR 映射最低亮度（自动）"
 msgctxt "#69557"
 msgid "Core 3 Mode 3 uses a hardware-fixed 0.005–100 nit BT.1886 OETF (20,000:1). The displayed floor is the decoded VSVDB peak divided by 20,000. VSVDB quantisation limits how closely the encoded minimum can match this floor."
 msgstr "Core 3 模式 3 使用硬件固定的 0.005–100 尼特 BT.1886 OETF（20,000:1）。显示的最低亮度为 VSVDB 解码峰值除以 20,000。VSVDB 的量化步进限制了编码最低亮度与此值的匹配精度。"
+
+msgctxt "#69558"
+msgid "Map to HDR10 (unavailable)"
+msgstr "映射为HDR10（不可用）"
+
+msgctxt "#69559"
+msgid "Map to Dolby Vision (unavailable)"
+msgstr "映射为杜比视界（不可用）"
+
+msgctxt "#69560"
+msgid "Discard metadata (unavailable)"
+msgstr "丢弃元数据（不可用）"
